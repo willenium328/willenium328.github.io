@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "io.github.uwillenium328.thecabin", "sha256_cert_fingerprints": ["6C:A2:35:84:66:3E:CF:7C:8C:35:33:2B:92:A1:66:B0:FE:31:74:F2:1F:60:93:7F:E8:FB:B2:78:3D:9C:15:47"]}}]
